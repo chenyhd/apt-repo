@@ -1,0 +1,14 @@
+Package: essh
+Version: 0.10.0
+Architecture: amd64
+Maintainer: chenyhd <chenyhd@users.noreply.github.com>
+Installed-Size: 5020
+Filename: pool/stable/main/essh_0.10.0_linux_amd64.deb
+Size: 2165482
+MD5sum: 6d9e923bca711512187fe7f9e295e4cc
+SHA1: fde40d866e1f71fb98a0f3398a747f749bec229c
+SHA256: 34af71b6b148309330f3ddbd1a2b3be5e26f838ed430adb02c2cb031c9a491b4
+Priority: optional
+Homepage: https://github.com/chenyhd/essh
+Description: Encrypted SSH client — store server credentials, connect by name
+

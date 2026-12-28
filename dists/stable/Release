@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 22:50:03 +0000
+Label: essh
+Origin: essh
+Suite: stable
+MD5Sum:
+ 3b6e2f6a777f25e5c2804a57259f87a0              498 main/binary-amd64/Packages
+ c4e8bee1316354cae3ed6757717f1d9e              392 main/binary-amd64/Packages.gz
+ 8c60c1a71a1b82bfbf75dc87d39aa1da              498 main/binary-arm64/Packages
+ 6fc9308d5971e28395d41dba4d935012              393 main/binary-arm64/Packages.gz
+SHA1:
+ 4fe7c9569fdba0e189e2eda53210fd449d92832c              498 main/binary-amd64/Packages
+ 81b44161553a523e13780a021b2ba340c56ab826              392 main/binary-amd64/Packages.gz
+ 157e477d06d0513d27d7b97348ca9a57d97a3421              498 main/binary-arm64/Packages
+ 2d3a0a765df45425319ab742b5b5143e906562dd              393 main/binary-arm64/Packages.gz
+SHA256:
+ 1f380e1be750361c7481acd111368806f951a92416b7fbf7a6bc8026da87c403              498 main/binary-amd64/Packages
+ c3487fb426f99adc837e997ba59de3d6acd16c7b7702e7f94821ffd1801b0ca6              392 main/binary-amd64/Packages.gz
+ 621b9d0249c55d6559bd83735a55c524aff2d75f1ff9aa92b7b93db955a65165              498 main/binary-arm64/Packages
+ 02b20694d23a42b54e42d771d8cce69c084a3978d98f62b3c14d7127b3c08759              393 main/binary-arm64/Packages.gz
+SHA512:
+ 03d9bbcf0d0a2c092b3d4b1d81f6e5fa50222294c2e8162144d5bcd596d9d18ba85fc369ae2cb4f1e32f0d6dcdda5bff7db6e39d234e27b5238af63dd86a3f78              498 main/binary-amd64/Packages
+ f23aeb99da87a4c860939166a3d877f7ab35a85d2e9c62afa43630d6b8a719e97d76641e66579008c359b756d8dc625ecc024db26e79d2069c6ea83e20c689aa              392 main/binary-amd64/Packages.gz
+ 5c958cf6672ef31acb8c1d2fd85e5088a62f84c6267e25539483fc7074c9d6bec6f56a8f80865b0cad77ff37ae0ad4628ad96eee8dc6e2207db591154e2020ff              498 main/binary-arm64/Packages
+ 5dc5278a3a85480e7abe94705c66970767187cdea74e427d13365e41de4a78dbfde506505b06fdc76b8716e146ac541198628caa5aa6667d71b177e333605e7d              393 main/binary-arm64/Packages.gz
